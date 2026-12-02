@@ -24,3 +24,14 @@
 punkti = speks ** 2 + veikliba * 3
 
 
+## Formulas pārbaude
+Mazas vērtības:
+2 ** 2 + 3 * 3 = 13
+Vidējas vērtības:
+5 ** 2 + 6 * 3 = 43
+Lielas vērtības: 
+10 ** 2 + 12 * 3 = 136
+
+## Secinājums 
+Formulu ir svarīgi pārbaudīt pirms visas programmas rakstīšanas, lai savlaicīgi atrastu kļūdas aprēķinos.
+

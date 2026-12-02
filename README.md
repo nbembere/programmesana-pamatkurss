@@ -13,5 +13,9 @@ Autors: **Nora Bembere**
 ## Secinājums
 .md fails nav parasts teksta fails, jo Markdown ļauj formatēt virsrakstus, sarakstus un treknrakstu.
 
-
+## Skaitļu duelītis
+Spēli var palaist ar komanduy pythion pd1/26.py.
+Spēlētājs ievada savu vārdu, spēku un veiksmi.
+Formula: rezultats = speks 8* 2 + veiksme * 3
+Darba vietā sēžu taisni un monitors ir acu augstumā.
 
